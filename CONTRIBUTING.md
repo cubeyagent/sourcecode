@@ -43,3 +43,10 @@ Code-OSS) and version, what you expected, and what happened.
 
 By contributing you agree your work is licensed under the MIT License and
 that you will follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Contributors
+
+- **GhostMox** - contributor
+- **Dotzy** - contributor
+
+Thanks to GhostMox and Dotzy for creating and contributing to SourceCode.
