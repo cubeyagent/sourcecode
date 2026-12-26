@@ -130,8 +130,8 @@ function renderFiles() {
 
     const t = document.createElement("button");
     t.className = "tab" + (name === current ? " active" : "");
-    t.textContent = name + " ×";
-    t.onclick = e => { if(e.offsetX>t.clientWidth-24) closeTab(name); else openFile(name); };
+    t.textContent = name + " ✎ ×";
+    t.onclick = e => { if(e.offsetX>t.clientWidth-24) closeTab(name); else if(e.offsetX>t.clientWidth-52) renameTab(name); else openFile(name); };
     t.ondblclick=()=>renameTab(name); tabs.appendChild(t);
   });
   const add=document.createElement("button"); add.className="tab"; add.textContent="+"; add.onclick=addTab; tabs.appendChild(add);
