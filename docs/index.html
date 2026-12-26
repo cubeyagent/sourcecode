@@ -130,11 +130,14 @@ function renderFiles() {
 
     const t = document.createElement("button");
     t.className = "tab" + (name === current ? " active" : "");
-    t.textContent = name;
-    t.onclick = () => openFile(name);
+    t.textContent = name + " ×";
+    t.onclick = e => { if(e.offsetX>t.clientWidth-24) closeTab(name); else openFile(name); };
     tabs.appendChild(t);
   });
+  const add=document.createElement("button"); add.className="tab"; add.textContent="+"; add.onclick=addTab; tabs.appendChild(add);
 }
+function addTab(){ persist(); let n=1; while(files["untitled-"+n+".txt"]) n++; const name="untitled-"+n+".txt"; files[name]=""; openFile(name); }
+function closeTab(name){ persist(); const names=Object.keys(files); if(names.length===1) return; const i=names.indexOf(name); delete files[name]; if(current===name) current=Object.keys(files)[Math.max(0,i-1)]; editor.value=files[current]; renderFiles(); renderLines(); persist(); }
 function renderLines() {
   const count = editor.value.split("\n").length;
   lines.innerHTML = Array.from({length: count}, (_, i) => i + 1).join("<br>");
