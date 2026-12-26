@@ -68,7 +68,7 @@ footer{display:flex;align-items:center;gap:18px;padding:0 14px;font-size:12px;co
 <div class="settings" id="settings" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
   <div class="card">
     <h1 id="settingsTitle">Settings</h1>
-    <p>Clean editor settings. Changes apply to the open file.</p>
+    
     <label class="option">
       <input type="checkbox" id="sayHi">
       <span><b>make code say hi</b><small>Select this and SourceCode inserts HelloWorld("print") into the open file.</small></span>
@@ -81,7 +81,7 @@ footer{display:flex;align-items:center;gap:18px;padding:0 14px;font-size:12px;co
       <input type="checkbox" id="wrap" checked>
       <span><b>word wrap</b><small>Wrap long lines inside the editor.</small></span>
     </label>
-    <div class="note" id="note" aria-live="polite"></div>
+    <label class="option"><input type="checkbox" id="lineNumbers" checked><span><b>line numbers</b></span></label><label class="option"><input type="checkbox" id="bigText"><span><b>big text</b></span></label><label class="option"><input type="checkbox" id="autoSave" checked><span><b>auto save</b></span></label><div class="note" id="note" aria-live="polite"></div>
     <div class="card-actions"><button class="btn primary" id="closeSettings">Done</button></div>
   </div>
 </div>
@@ -231,6 +231,6 @@ wrap.addEventListener("change", () => {
   editor.style.whiteSpace = wrap.checked ? "pre-wrap" : "pre";
 });
 editor.style.whiteSpace = "pre-wrap";
-</script>
+document.querySelector("#lineNumbers").onchange=e=>lines.style.display=e.target.checked?"block":"none";document.querySelector("#bigText").onchange=e=>editor.style.fontSize=e.target.checked?"20px":"16px";</script>
 </body>
 </html>
