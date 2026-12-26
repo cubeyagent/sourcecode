@@ -1,4 +1,21 @@
-# SourceCode
+<p align="center">
+  <img src="assets/sourcecode.png" alt="SourceCode logo" width="96" height="96">
+</p>
+
+<h1 align="center">SourceCode</h1>
+
+<p align="center">
+  A clean, minimal, dark-only editor mod for Visual Studio Code (Code-OSS).<br>
+  Black and white, with green and blue accents. Less clutter, just code.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square"></a>
+  <a href="docs/RELEASE_NOTES.md"><img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-3B82F6?style=flat-square"></a>
+  <img alt="Theme: dark only" src="https://img.shields.io/badge/theme-dark%20only-000000?style=flat-square">
+  <img alt="Accents: green and blue" src="https://img.shields.io/badge/accents-green%20%2B%20blue-2563EB?style=flat-square">
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-22C55E?style=flat-square"></a>
+</p>
 
 **SourceCode** is a free, open-source mod of Visual Studio Code (Code-OSS) by GhostMox and Dotzy.
 
@@ -22,14 +39,6 @@ The settings example includes the wrong option:
 Select it in Settings (or run **SourceCode: Make Code Say Hi**) and it inserts
 `HelloWorld("print")` into the active editor. Deselect it and that line is
 removed again, reverting the change.
-
-## No AI
-
-**SourceCode has no AI.** No AI panel, no Copilot, no chat, no AI commands,
-no AI branding. The branding patch strips AI built-in extensions from a
-Code-OSS build, and the recommended settings set
-`chat.disableAIFeatures: true`, turn Copilot off, and disable telemetry.
-Just an editor.
 
 ## Quick install (mod your current editor)
 
@@ -64,14 +73,29 @@ the install script above is the fast path.
 ## Layout
 
 ```text
+.github/       issue templates, pull request template, release notes config
 assets/        logo (svg + png)
-docs/          forking guide
+docs/          forking guide, release notes
 extensions/    sourcecode-theme (dark only), sourcecode-welcome
 scripts/       branding patch + extension packaging
 settings/      recommended clean, dark-only settings
 product.json   Code-OSS product overrides (name, no AI, no telemetry)
 install.sh     mod an existing editor
 ```
+
+## Documentation
+
+- [Changelog](CHANGELOG.md)
+- [Release notes](docs/RELEASE_NOTES.md)
+- [Roadmap](ROADMAP.md)
+- [Forking guide](docs/FORKING.md)
+
+## Community
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Issues](https://github.com/dotzyagent/sourcecode/issues)
 
 ## License
 
