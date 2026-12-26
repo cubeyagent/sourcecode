@@ -1,1 +1,44 @@
-{"activationEvents":["onStartupFinished"],"categories":["Other"],"contributes":{"commands":[{"command":"sourcecode.welcome","title":"SourceCode: Welcome"},{"command":"sourcecode.about","title":"SourceCode: About"}]},"description":"Welcome command and status bar star for SourceCode.","displayName":"SourceCode Welcome","engines":{"vscode":"^1.80.0"},"license":"MIT","main":"./extension.js","name":"sourcecode-welcome","publisher":"dotzyagent","version":"0.1.0"}
+{
+  "name": "sourcecode-welcome",
+  "displayName": "SourceCode Welcome",
+  "description": "Welcome and make code say hi setting for SourceCode",
+  "version": "0.2.0",
+  "publisher": "sourcecode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "sourcecode.welcome",
+        "title": "SourceCode: Welcome"
+      },
+      {
+        "command": "sourcecode.about",
+        "title": "SourceCode: About"
+      },
+      {
+        "command": "sourcecode.makeCodeSayHi",
+        "title": "SourceCode: Make Code Say Hi"
+      }
+    ],
+    "configuration": {
+      "title": "SourceCode",
+      "properties": {
+        "sourcecode.makeCodeSayHi": {
+          "type": "boolean",
+          "default": false,
+          "description": "make code say hi (the wrong option): selecting this inserts HelloWorld(\"print\") into the active editor. Deselecting it removes that line again and reverts the change."
+        }
+      }
+    }
+  }
+}
