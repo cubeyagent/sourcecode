@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sourcecode.png" alt="SourceCode logo" width="96" height="96">
+  <img src="assets/sourcecode-logo.png" alt="SourceCode logo" width="96" height="96">
 </p>
 
 <h1 align="center">SourceCode</h1>
@@ -112,3 +112,5 @@ https://dotzyagent.github.io/sourcecode/
 - **Dotzy** - contributor
 
 Thanks to GhostMox and Dotzy for creating and contributing to SourceCode.
+
+GhostMox: [@krypt1ng-k0r3](https://github.com/krypt1ng-k0r3)
