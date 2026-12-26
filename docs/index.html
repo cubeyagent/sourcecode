@@ -36,7 +36,7 @@ footer{display:flex;align-items:center;gap:18px;padding:0 14px;font-size:12px;co
 .note{min-height:22px;color:var(--green);font-size:13px;margin:12px 2px}
 .card-actions{display:flex;justify-content:flex-end;gap:10px}
 @media(max-width:700px){main{grid-template-columns:64px 1fr}aside{padding:12px 6px}.side-title,.file span,.newfile{display:none}.file{justify-content:center}header .btn{padding:7px 9px}.brand{font-size:15px}}
-@media(max-width:700px){body{font-size:16px}header{padding:10px}main{grid-template-columns:56px 1fr}textarea{font-size:16px;padding:14px}.btn{min-height:44px}footer{font-size:12px}}</style>
+@media(max-width:700px){body{font-size:16px}header{padding:10px}main{grid-template-columns:56px 1fr}textarea{font-size:16px;padding:14px}.btn{min-height:44px}footer{font-size:12px}}@media(max-width:700px){*{touch-action:manipulation}html,body{height:100dvh;overscroll-behavior:none}.app{height:100dvh}header{gap:6px}.brand{font-size:14px}.btn{padding:10px}.tabs{overflow-x:auto;scrollbar-width:none}.tab{min-height:44px;white-space:nowrap}aside{width:56px}textarea{font-size:16px}}</style>
 <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/dotzyagent/sourcecode/main/assets/sourcecode-logo.png"></head>
 <body>
 <div class="app">
@@ -62,7 +62,7 @@ footer{display:flex;align-items:center;gap:18px;padding:0 14px;font-size:12px;co
       </div>
     </section>
   </main>
-  <footer><span id="pos">Ln 1, Col 1</span><span id="saved">Saved locally</span><span class="spacer"></span><span>SourceCode Web</span></footer>
+  <footer><span id="pos">Ln 1, Col 1</span><span id="saved">Saved on phone</span><span class="spacer"></span><span>SourceCode Web</span></footer>
 </div>
 
 <div class="settings" id="settings" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
@@ -114,7 +114,7 @@ function persist() {
   files[current] = editor.value;
   localStorage.setItem("sourcecode-web-files", JSON.stringify(files));
   localStorage.setItem("sourcecode-web-current", current);
-  saved.textContent = "Saved locally";
+  saved.textContent = "Saved on phone";
 }
 function renderFiles() {
   fileList.innerHTML = "";
@@ -172,7 +172,7 @@ editor.addEventListener("keydown", e => {
     editor.dispatchEvent(new Event("input"));
   }
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "s") {
-    e.preventDefault(); persist(); saved.textContent = "Saved locally";
+    e.preventDefault(); persist(); saved.textContent = "Saved on phone";
   }
 });
 
