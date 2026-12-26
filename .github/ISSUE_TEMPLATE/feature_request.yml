@@ -1,0 +1,8 @@
+name: Feature request
+description: Suggest a SourceCode feature
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: What should SourceCode add?}
+    validations: {required: true}
