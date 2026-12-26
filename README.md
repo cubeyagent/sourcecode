@@ -101,3 +101,14 @@ install.sh     mod an existing editor
 
 MIT. VS Code / Code-OSS is (c) Microsoft, also MIT. SourceCode is not
 affiliated with or endorsed by Microsoft.
+
+## Website
+
+https://dotzyagent.github.io/sourcecode/
+
+## Contributors
+
+- **GhostMox** - contributor
+- **Dotzy** - contributor
+
+Thanks to GhostMox and Dotzy for creating and contributing to SourceCode.
