@@ -4,17 +4,30 @@
 
 It is not a giant clone of the whole VS Code repo. It is a lightweight starter kit:
 
-- **Branding** — `product.json` that renames Code-OSS to SourceCode
-- **Theme** — SourceCode Dark + SourceCode Light (black / white / blue, Dotzy style)
-- **Welcome extension** — a tiny built-in extension with SourceCode commands
-- **Install script** — puts the theme + extension into your existing VS Code / VSCodium in seconds
-- **Fork guide** — honest steps to build a real standalone SourceCode app from Code-OSS
+- **Branding** - `product.json` that renames Code-OSS to SourceCode
+- **Theme** - SourceCode Dark only: clean, minimal black and white with green and blue accents. No light theme.
+- **Welcome extension** - a tiny built-in extension with SourceCode commands
+- **Settings** - a clean, low-clutter editor setup in `settings/sourcecode-settings.json`
+- **Install script** - puts the theme and extension into your existing VS Code / VSCodium in seconds
+- **Fork guide** - honest steps to build a real standalone SourceCode app from Code-OSS
+
+## make code say hi
+
+The settings example includes the wrong option:
+
+```json
+"sourcecode.makeCodeSayHi": false
+```
+
+Select it in Settings (or run **SourceCode: Make Code Say Hi**) and it inserts
+`HelloWorld("print")` into the active editor. Deselect it and that line is
+removed again, reverting the change.
 
 ## No AI
 
-**SourceCode has no AI.** No AI panel, no Copilot, no chat, no AI
-commands, no AI branding. The branding patch strips AI built-in
-extensions from a Code-OSS build, and the recommended settings set
+**SourceCode has no AI.** No AI panel, no Copilot, no chat, no AI commands,
+no AI branding. The branding patch strips AI built-in extensions from a
+Code-OSS build, and the recommended settings set
 `chat.disableAIFeatures: true`, turn Copilot off, and disable telemetry.
 Just an editor.
 
@@ -33,41 +46,34 @@ The script detects `code`, `codium`, and `code-oss`, and copies the
 extensions into that editor's extensions folder. It does not touch your
 settings unless you pass `--settings`.
 
+Options:
+
 ```sh
-./install.sh --settings   # also merge the recommended SourceCode settings
+./install.sh --settings   # also merge the recommended settings (backs up yours first)
 ./install.sh --dry-run    # show what would happen, change nothing
 ```
 
-## Build the real standalone app (fork)
+## Build a real standalone SourceCode
 
 See [docs/FORKING.md](docs/FORKING.md). Short version: clone
-[microsoft/vscode](https://github.com/microsoft/vscode) (Code-OSS, MIT),
-apply our branding with `scripts/apply-branding.py`, then build with the
-upstream instructions. That build is heavy (gigabytes, long compile) —
-that is exactly why this repo ships the lightweight mod first.
+microsoft/vscode, apply `product.json` and
+`scripts/apply-branding.py`, drop in the bundled extensions, then build
+with the usual Code-OSS gulp tasks. That takes a beefy machine and a while;
+the install script above is the fast path.
 
-## What's inside
+## Layout
 
-| Path | What it is |
-| --- | --- |
-| `product.json` | SourceCode branding for a Code-OSS build |
-| `extensions/sourcecode-theme/` | Dark + light themes |
-| `extensions/sourcecode-welcome/` | Welcome command + status bar star |
-| `settings/sourcecode-settings.json` | Recommended settings |
-| `install.sh` | One-command mod installer |
-| `scripts/apply-branding.py` | Patches a Code-OSS checkout to SourceCode |
-| `scripts/package-extensions.sh` | Builds `.vsix` files (needs `npx`) |
-| `docs/FORKING.md` | How to make the full standalone fork |
-
-## Honest limits
-
-- This repo does **not** contain Microsoft's VS Code source or binaries.
-  The editor itself comes from Code-OSS (MIT) — we only ship our mod on top.
-- The install script mods an editor you already have. The standalone app
-  needs the full Code-OSS build described in the fork guide.
-- "Visual Studio Code" is a Microsoft trademark. SourceCode is an
-  independent mod and is not affiliated with Microsoft.
+```text
+assets/        logo (svg + png)
+docs/          forking guide
+extensions/    sourcecode-theme (dark only), sourcecode-welcome
+scripts/       branding patch + extension packaging
+settings/      recommended clean, dark-only settings
+product.json   Code-OSS product overrides (name, no AI, no telemetry)
+install.sh     mod an existing editor
+```
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Code-OSS itself is MIT licensed by Microsoft.
+MIT. VS Code / Code-OSS is (c) Microsoft, also MIT. SourceCode is not
+affiliated with or endorsed by Microsoft.
