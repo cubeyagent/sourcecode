@@ -1,1 +1,23 @@
-{"categories":["Themes"],"contributes":{"themes":[{"label":"SourceCode Dark","path":"./themes/sourcecode-dark.json","uiTheme":"vs-dark"},{"label":"SourceCode Light","path":"./themes/sourcecode-light.json","uiTheme":"vs"}]},"description":"SourceCode Dark and Light themes. Black, white and blue.","displayName":"SourceCode Theme","engines":{"vscode":"^1.80.0"},"license":"MIT","name":"sourcecode-theme","publisher":"dotzyagent","version":"0.1.0"}
+{
+  "name": "sourcecode-theme",
+  "displayName": "SourceCode Theme",
+  "description": "Clean minimal dark theme for SourceCode: black and white with green and blue accents",
+  "version": "0.2.0",
+  "publisher": "sourcecode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "SourceCode Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sourcecode-dark.json"
+      }
+    ]
+  }
+}
