@@ -17,6 +17,8 @@
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-22C55E?style=flat-square"></a>
 </p>
 
+![SourceCode preview with Rust code](assets/sourcecode-rust-preview.png)
+
 **SourceCode** is a free, open-source mod of Visual Studio Code (Code-OSS) by GhostMox and Dotzy.
 
 It is not a giant clone of the whole VS Code repo. It is a lightweight starter kit:
@@ -114,3 +116,5 @@ https://dotzyagent.github.io/sourcecode/
 Thanks to GhostMox and Dotzy for creating and contributing to SourceCode.
 
 GhostMox: [@krypt1ng-k0r3](https://github.com/krypt1ng-k0r3)
+<p align="center">
+  <img src="assets/sourcecode-rust-preview.png" alt="SourceCode preview with Rust 
