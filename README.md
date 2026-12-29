@@ -30,7 +30,7 @@ It is not a giant clone of the whole VS Code repo. It is a lightweight starter k
 - **Install script** - puts the theme and extension into your existing VS Code / VSCodium in seconds
 - **Fork guide** - honest steps to build a real standalone SourceCode app from Code-OSS
 
-## make code say hi
+## Make code say hi
 
 The settings example includes the wrong option:
 
